@@ -12,7 +12,9 @@
 **Utiliser** : `python3 tildes.py`, rien à installer. Une idée, un problème ?
 [Ouvrir une demande](https://github.com/astraeos-dev/Oc-anos/issues/new/choose).
 
-**Projet actif** · un des projets d'Astraeos : [site web](https://astraeos-dev.github.io/personnal-site/) ·
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="assets/brand/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · un des projets d'Astræos : [site web](https://astraeos-dev.github.io/Gaia/) ·
 [Céleste](https://github.com/astraeos-dev/Celeste_App) · [Helios](https://github.com/astraeos-dev/Helios) ·
 [astraeos-astro](https://github.com/astraeos-dev/astraeos-astro)
 
